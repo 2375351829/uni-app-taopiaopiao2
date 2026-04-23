@@ -1,0 +1,253 @@
+{
+  "pages": [
+    {
+      "path": "pages/movie/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "电影"
+      }
+    },
+    {
+      "path": "pages/movie/detail",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "影片详情"
+      }
+    },
+    {
+      "path": "pages/movie/list",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "影片列表",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/cinema/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "影院"
+      }
+    },
+    {
+      "path": "pages/cinema/detail",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "影院详情",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/discover/index",
+      "style": {
+        "navigationBarTitleText": "发现",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/mine/coupons",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "优惠券",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/mine/wishlist",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "想看列表",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/mine/settings",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "设置",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/mine/profile",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "个人信息",
+        "navigationBarBackgroundColor": "#FFFFFF",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages/seat",
+      "pages": [
+        {
+          "path": "select-cinema",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "选择影院",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "select-session",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "选择场次",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "select-seat",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "选择座位",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/order",
+      "pages": [
+        {
+          "path": "confirm",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "确认订单",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "payment",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "订单支付",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "list",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "我的订单",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "detail",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "订单详情",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/auth",
+      "pages": [
+        {
+          "path": "login",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "登录"
+          }
+        },
+        {
+          "path": "register",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "注册",
+            "navigationBarBackgroundColor": "#FFFFFF",
+            "navigationBarTextStyle": "black"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/search",
+      "pages": [
+        {
+          "path": "index",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "搜索"
+          }
+        }
+      ]
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "淘票票",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F5F5",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#F977A6",
+    "borderStyle": "white",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/movie/index",
+        "text": "电影",
+        "iconPath": "static/icons/tab_电影_默认.png",
+        "selectedIconPath": "static/icons/tab_电影_选中.png"
+      },
+      {
+        "pagePath": "pages/cinema/index",
+        "text": "影院",
+        "iconPath": "static/icons/tab_影院_默认.png",
+        "selectedIconPath": "static/icons/tab_影院_选中.png"
+      },
+      {
+        "pagePath": "pages/discover/index",
+        "text": "发现",
+        "iconPath": "static/icons/tab_发现_默认.png",
+        "selectedIconPath": "static/icons/tab_发现_选中.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/icons/tab_我的_默认.png",
+        "selectedIconPath": "static/icons/tab_我的_选中.png"
+      }
+    ]
+  },
+  "preloadRule": {
+    "pages/movie/index": {
+      "network": "all",
+      "packages": ["pages/seat"]
+    },
+    "pages/cinema/index": {
+      "network": "all",
+      "packages": ["pages/seat"]
+    }
+  },
+  "uniIdRouter": {}
+}

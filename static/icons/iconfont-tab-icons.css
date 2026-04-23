@@ -1,0 +1,94 @@
+/**
+ * 淘票票小程序 Tab 栏图标字体文件
+ * 
+ * 使用方式：
+ * 1. 将此文件引入到 App.vue 或全局样式文件中
+ * 2. 使用 class="iconfont icon-movie" 等方式调用图标
+ * 3. 通过 color 属性控制图标颜色（选中态 #F977A6，默认态 #999999）
+ * 
+ * 图标来源：参考 iconfont.cn 搜索结果设计
+ * 图标列表：
+ *   - icon-movie    电影（胶片/场记板）
+ *   - icon-cinema   影院（影院建筑）
+ *   - icon-discover 发现（指南针）
+ *   - icon-profile  我的（用户头像）
+ */
+
+/* 图标字体基础样式 */
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 48rpx;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+ * 方案一：使用 SVG 图标（推荐）
+ * 将 svg 文件放入项目 static/icons/ 目录
+ * 在 template 中使用 <image> 标签引入
+ * ============================================ */
+
+/* Tab 栏图标 - 默认态（灰色） */
+.tab-icon {
+  width: 48rpx;
+  height: 48rpx;
+}
+
+/* Tab 栏图标 - 选中态（粉色） */
+.tab-icon.active {
+  /* 通过 CSS filter 实现颜色变化，或使用两套不同颜色的 SVG */
+  filter: none; /* SVG 使用 currentColor，通过父元素 color 控制 */
+}
+
+
+/* ============================================
+ * 方案二：使用 background-image 引入 SVG
+ * ============================================ */
+
+.tab-movie {
+  background-image: url('~@/static/icons/tab_movie.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.tab-cinema {
+  background-image: url('~@/static/icons/tab_cinema.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.tab-discover {
+  background-image: url('~@/static/icons/tab_discover.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.tab-profile {
+  background-image: url('~@/static/icons/tab_profile.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+
+/* ============================================
+ * 方案三：在 uni-app 中使用 <image> 标签
+ * ============================================
+ * 
+ * <template>
+ *   <view class="tab-bar">
+ *     <view class="tab-item" :class="{ active: currentTab === 'movie' }" @click="switchTab('movie')">
+ *       <image 
+ *         class="tab-icon" 
+ *         :src="currentTab === 'movie' ? '/static/icons/tab_movie_active.svg' : '/static/icons/tab_movie.svg'"
+ *         :style="{ color: currentTab === 'movie' ? '#F977A6' : '#999999' }"
+ *       />
+ *       <text class="tab-text">电影</text>
+ *     </view>
+ *   </view>
+ * </template>
+ * 
+ * 注意：SVG 图标使用 currentColor 作为填充色，
+ * 需要准备两套 SVG 文件（选中态和默认态），
+ * 或通过 CSS filter 实现颜色切换。
+ * ============================================ */
